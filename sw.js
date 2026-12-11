@@ -1,13 +1,13 @@
 /* 서비스 워커 — 링크(http/https)로 연 경우에만 등록된다(file:// 더블클릭은 사용 안 함).
    전략: 네트워크 우선 → 실패하면 캐시. 온라인이면 늘 새 파일을 받고, 받은 것을 캐시에 갱신해 둔다.
    파일을 바꿔 배포할 때 VERSION 을 올리면 예전 캐시가 지워진다. */
-var VERSION = '2026-11-25-1';
+var VERSION = '2026-12-10-1';
 var CACHE = 'ttang-battle-' + VERSION;
 var FILES = [
   './', 'index.html', 'style.css', 'manifest.webmanifest',
   'game.js', 'voxel.js', 'music.js', 'editor.js',
   'sets/social-5.js', 'sets/social-6.js', 'sets/social-7.js', 'sets/social-8.js',
-  'sets/social-9.js', 'sets/social-10.js', 'sets/social-11.js', 'sets/social-12.js', 'sets/recreation.js',
+  'sets/social-9.js', 'sets/social-10.js', 'sets/social-11.js', 'sets/social-12.js', 'sets/tonghap-3-1.js', 'sets/recreation.js',
   'fonts/Galmuri11.woff2', 'fonts/Galmuri11-Bold.woff2',
   'icons/icon-192.png', 'icons/icon-512.png'
 ];

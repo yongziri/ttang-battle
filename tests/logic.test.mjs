@@ -188,9 +188,9 @@ test('createGame + isValidSave + JSON 왕복', () => {
 
 console.log('[문제 세트]');
 const sets = loadSets();
-test('세트 9개 로드, id 중복 없음', () => {
-  assert.equal(sets.length, 9);
-  assert.equal(new Set(sets.map((s) => s.id)).size, 9);
+test('세트 10개 로드, id 중복 없음', () => {
+  assert.equal(sets.length, 10);
+  assert.equal(new Set(sets.map((s) => s.id)).size, 10);
 });
 for (const s of sets) {
   test(`${s.id}: 형식·문항 수·level 분포`, () => {

@@ -174,7 +174,7 @@
 - `music.js` — 배경음악(WebAudio 오실레이터)
 - `sw.js`, `manifest.webmanifest`, `icons/` — 링크로 열었을 때 오프라인 사용·앱 설치(파일 더블클릭 실행에는 쓰이지 않음). 파일을 고쳐 다시 올릴 때 `sw.js`의 `VERSION`을 바꾸면 예전 캐시가 지워진다. 새 세트 파일을 추가하면 `sw.js`의 `FILES` 목록에도 넣는다.
 - `fonts/` — 갈무리11 글꼴(Galmuri11.woff2, Galmuri11-Bold.woff2)과 라이선스 파일
-- `sets/*.js` — 문제 세트(사회2 Ⅴ~Ⅻ, 레크리에이션)
+- `sets/*.js` — 문제 세트(사회2 Ⅴ~Ⅻ, 통합사회 Ⅲ-01, 레크리에이션)
 - `tests/logic.test.mjs` — 로직 테스트. `node tests/logic.test.mjs`로 실행
 
 글꼴: 갈무리(Galmuri, quiple), SIL Open Font License 1.1 — `fonts/LICENSE.txt`.
